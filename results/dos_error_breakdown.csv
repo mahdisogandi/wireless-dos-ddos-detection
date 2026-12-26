@@ -1,0 +1,9 @@
+attack_subcategory,predicted,error_count
+DoS_Slowloris,DDoS,182
+DoS_ACK,DDoS,42
+DoS_ICMP,DDoS,35
+DoS_SYN,Other Attack,12
+DoS_ACK,Other Attack,7
+DoS_SYN,DDoS,3
+DoS_ICMP,Other Attack,2
+DoS_Slowloris,Benign,1

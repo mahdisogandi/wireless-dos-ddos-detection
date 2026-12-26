@@ -1,0 +1,5 @@
+,Benign,DoS,DDoS,Other Attack
+Benign,10496,4,149,15
+DoS,1,4437,262,21
+DDoS,6,18,15052,8
+Other Attack,0,23,164,14588

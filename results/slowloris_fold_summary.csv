@@ -1,0 +1,6 @@
+,accuracy,accuracy,macro_f1,macro_f1,dos_recall,dos_recall,slowloris_recall,slowloris_recall,slowloris_to_ddos,slowloris_to_ddos
+,mean,std,mean,std,mean,std,mean,std,mean,std
+experiment,,,,,,,,,,
+baseline_15_features,0.985169,0.000941,0.982089,0.000966,0.939845,0.005746,0.833812,0.031294,36.4,6.8775
+without_dlMcs,0.985766,0.000478,0.982734,0.000605,0.942174,0.004987,0.842046,0.021331,34.6,4.827007
+without_dlMcs_sinr,0.983954,0.001382,0.980712,0.001203,0.936455,0.004157,0.823223,0.015373,38.6,4.449719
