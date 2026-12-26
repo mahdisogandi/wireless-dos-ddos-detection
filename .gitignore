@@ -1,0 +1,42 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# IDE and editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset files
+dataset/raw/*
+dataset/processed/*
+
+# Keep directory structure
+!dataset/raw/.gitkeep
+!dataset/processed/.gitkeep
+
+# Generated model files
+*.joblib
+*.pkl
+*.model
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
