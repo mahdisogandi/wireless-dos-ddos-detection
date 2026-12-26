@@ -40,3 +40,6 @@ dataset/processed/*
 
 # OS files
 .DS_Store
+
+# Trained models
+models/

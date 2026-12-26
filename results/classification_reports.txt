@@ -1,0 +1,83 @@
+
+==================================================
+multiclass - Decision Tree
+==================================================
+              precision    recall  f1-score   support
+
+      Benign       0.99      0.99      0.99      2133
+         DoS       0.96      0.96      0.96       945
+        DDoS       0.98      0.98      0.98      3017
+Other Attack       0.99      0.99      0.99      2955
+
+    accuracy                           0.98      9050
+   macro avg       0.98      0.98      0.98      9050
+weighted avg       0.98      0.98      0.98      9050
+
+
+==================================================
+multiclass - Random Forest
+==================================================
+              precision    recall  f1-score   support
+
+      Benign       1.00      0.99      0.99      2133
+         DoS       0.99      0.93      0.96       945
+        DDoS       0.96      1.00      0.98      3017
+Other Attack       1.00      0.98      0.99      2955
+
+    accuracy                           0.98      9050
+   macro avg       0.99      0.98      0.98      9050
+weighted avg       0.98      0.98      0.98      9050
+
+
+==================================================
+multiclass - Logistic Regression
+==================================================
+              precision    recall  f1-score   support
+
+      Benign       0.78      0.73      0.76      2133
+         DoS       0.31      0.57      0.40       945
+        DDoS       0.82      0.78      0.80      3017
+Other Attack       0.85      0.70      0.76      2955
+
+    accuracy                           0.72      9050
+   macro avg       0.69      0.69      0.68      9050
+weighted avg       0.77      0.72      0.74      9050
+
+
+==================================================
+binary - Decision Tree
+==================================================
+              precision    recall  f1-score   support
+
+Non-DoS/DDoS       0.99      0.99      0.99      5088
+    DoS/DDoS       0.98      0.99      0.98      3961
+
+    accuracy                           0.99      9049
+   macro avg       0.99      0.99      0.99      9049
+weighted avg       0.99      0.99      0.99      9049
+
+
+==================================================
+binary - Random Forest
+==================================================
+              precision    recall  f1-score   support
+
+Non-DoS/DDoS       1.00      0.98      0.99      5088
+    DoS/DDoS       0.98      1.00      0.99      3961
+
+    accuracy                           0.99      9049
+   macro avg       0.99      0.99      0.99      9049
+weighted avg       0.99      0.99      0.99      9049
+
+
+==================================================
+binary - Logistic Regression
+==================================================
+              precision    recall  f1-score   support
+
+Non-DoS/DDoS       0.86      0.81      0.83      5088
+    DoS/DDoS       0.77      0.83      0.80      3961
+
+    accuracy                           0.82      9049
+   macro avg       0.82      0.82      0.82      9049
+weighted avg       0.82      0.82      0.82      9049
